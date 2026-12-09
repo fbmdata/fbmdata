@@ -1,8 +1,8 @@
-# FBM Analytics
+# fbm — fly by metrics
 
 ## Data products for social media, APIs and AI agents
 
-**FBM Analytics · ООО «ФБМ Аналитикс»** is an accredited Russian IT company.
+**fbm · ООО «ФБМ Аналитикс»** is an accredited Russian IT company.
 We build products that collect public social-media data, turn it into
 structured metrics and automate research, monitoring and reporting.
 
@@ -15,8 +15,8 @@ structured metrics and automate research, monitoring and reporting.
 
 | Product | What it does |
 | --- | --- |
-| [MaxStat](https://maxstat.ru) | Analytics, discovery and monitoring for channels and publications in the MAX messenger — with a web interface, API and MCP server. |
-| [FBM API](https://fbmapi.ru) | Structured data on more than one million blogs across ten platforms, refreshed every two weeks for influencer research and campaign planning. |
+| [MaxStat](https://maxstat.ru) | Search and analyze MAX channels and posts on the web or through the API and MCP. Set up monitoring in the MaxStat dashboard. |
+| [fbm API](https://fbmapi.ru) | Structured data on more than one million blogs across ten platforms, refreshed every two weeks for influencer research and campaign planning. |
 | [OnLook](https://onlookbot.ru) | Automated publication screenshots, engagement metrics and social-media reports without repetitive manual work. |
 
 We also build custom dashboards, data-collection systems, API integrations and
@@ -46,7 +46,7 @@ The index keeps growing; current totals are available through the MCP itself.
 - Analyze total, average and maximum views and reactions per post.
 - Measure publishing frequency and the distribution of text, photo, video,
   file and other post formats.
-- Add a public or invite-only MAX channel to the tracking queue.
+- Add a public or invite-only MAX channel to the MaxStat data collection queue.
 
 ### Publications
 
@@ -56,18 +56,22 @@ The index keeps growing; current totals are available through the MCP itself.
 - Retrieve daily view and reaction histories for an individual publication.
 - Discover forwards and see which channels republished the original post.
 
-### Monitoring and operations
+### API account
 
-- Subscribe a webhook to every new post from a channel.
-- Subscribe a webhook to posts matching a keyword, optionally within a
-  category.
-- List, inspect, pause, resume, update and delete webhook subscriptions.
 - Check the current API plan, credit balance and request-level usage history.
 
-The server exposes **21 MCP tools**. See the
+The server exposes **15 MCP tools**. See the
 [complete data contract and setup guide](https://github.com/fbmdata/maxstat-mcp)
 or [get an API token](https://maxstat.ru/dashboard/api). A Test Drive provides
 1,000 credits every 30 days and activates with the first API request.
+
+## Monitoring in the MaxStat dashboard
+
+Create a rule under [Monitoring](https://maxstat.ru/dashboard/monitoring).
+Add a recipient under [Notifications](https://maxstat.ru/dashboard/notifications)
+and select it in the rule. MaxStat sends matching events to your public HTTPS
+webhook, MAX, or Telegram. Monitoring requires an active paid plan.
+Rules and recipients cannot be managed through the API or MCP.
 
 ## Engineering
 
@@ -102,8 +106,8 @@ hours of routine work.
 
 | Продукт | Какие задачи решает |
 | --- | --- |
-| [MaxStat](https://maxstat.ru) | Поиск, аналитика и мониторинг каналов и публикаций MAX через веб-интерфейс, API и MCP. |
-| [FBM API](https://fbmapi.ru) | Структурированные данные более чем о миллионе блогов на десяти платформах для поиска авторов, анализа рынка и планирования кампаний. |
+| [MaxStat](https://maxstat.ru) | Поиск и аналитика каналов и публикаций MAX через веб-интерфейс, API и MCP. Мониторинг настраивается в личном кабинете. |
+| [fbm API](https://fbmapi.ru) | Структурированные данные более чем о миллионе блогов на десяти платформах для поиска авторов, анализа рынка и планирования кампаний. |
 | [OnLook](https://onlookbot.ru) | Автоматические скриншоты публикаций, сбор метрик и подготовка отчётов по социальным платформам без ручной рутины. |
 
 ### MaxStat MCP: какие данные получает AI-агент
@@ -134,7 +138,7 @@ Cursor и другие MCP-клиенты к живому индексу MaxStat
 - Частота публикаций и распределение контента по форматам: текст, фото, видео,
   файлы и другие типы.
 - Добавление публичного или доступного по приглашению канала MAX в очередь
-  отслеживания.
+  сбора данных MaxStat.
 
 #### Публикации
 
@@ -144,24 +148,29 @@ Cursor и другие MCP-клиенты к живому индексу MaxStat
 - Дневная история просмотров и реакций отдельной публикации.
 - Найденные пересылки и список каналов, которые разместили исходный материал.
 
-#### Мониторинг и работа с API
+#### Учётная запись API
 
-- Webhook-подписка на все новые публикации выбранного канала.
-- Webhook-подписка на публикации с ключевым словом, в том числе внутри
-  конкретной категории.
-- Просмотр, приостановка, возобновление, изменение и удаление подписок.
 - Проверка тарифа, остатка кредитов и истории списаний по отдельным запросам.
 
-Сервер предоставляет **21 MCP-инструмент**. Полный контракт данных и инструкции
+Сервер предоставляет **15 инструментов MCP**. Полный контракт данных и инструкции
 по подключению находятся в
 [репозитории MaxStat MCP](https://github.com/fbmdata/maxstat-mcp). Получить
 токен можно в [личном кабинете MaxStat API](https://maxstat.ru/dashboard/api).
 Test Drive активируется первым API-запросом и предоставляет 1 000 кредитов
 каждые 30 дней.
 
+### Мониторинг в личном кабинете MaxStat
+
+Создайте правило в разделе [«Мониторинг»](https://maxstat.ru/dashboard/monitoring).
+Добавьте получателя в разделе [«Уведомления»](https://maxstat.ru/dashboard/notifications)
+и выберите его в правиле. MaxStat отправляет подходящие под правило события
+на ваш публичный HTTPS-вебхук, в MAX или Telegram. Для мониторинга нужен
+действующий платный тариф. Управление правилами и получателями через API или MCP
+недоступно.
+
 ### Разработка и интеграции под задачи бизнеса
 
-Команда ФБМ Аналитикс проектирует и поддерживает:
+Команда fbm проектирует и поддерживает:
 
 - высоконагруженные системы сбора и обработки публичных данных;
 - корпоративные API и интеграции с MCP и AI-агентами;
