@@ -1,10 +1,8 @@
 # fbm — fly by metrics
 
-## Data products for social media, APIs and AI agents
-
-**fbm · ООО «ФБМ Аналитикс»** is an accredited Russian IT company.
-We build products that collect public social-media data, turn it into
-structured metrics and automate research, monitoring and reporting.
+We build products for social media data: MAX analytics, creator discovery,
+audience research, APIs and integrations for AI clients.
+**ООО «ФБМ Аналитикс»** is an accredited Russian IT company.
 
 [![Website](https://img.shields.io/badge/Website-fbmdata.ru-4830E6)](https://fbmdata.ru)
 [![MaxStat](https://img.shields.io/badge/MAX_analytics-MaxStat-4830E6)](https://maxstat.ru)
@@ -15,175 +13,102 @@ structured metrics and automate research, monitoring and reporting.
 
 | Product | What it does |
 | --- | --- |
-| [MaxStat](https://maxstat.ru) | Search and analyze MAX channels and posts on the web or through the API and MCP. Set up monitoring in the MaxStat dashboard. |
-| [fbm API](https://fbmapi.ru) | Structured data on more than one million blogs across ten platforms, refreshed every two weeks for influencer research and campaign planning. |
-| [OnLook](https://onlookbot.ru) | Automated publication screenshots, engagement metrics and social-media reports without repetitive manual work. |
+| [MaxStat](https://maxstat.ru) | Search and analyze MAX channels and posts through the website, API and MCP. Set up monitoring in the dashboard. |
+| [Persona](https://fbmpersona.ru/home) | Find creators, channels and communities from a brief and a description of your target audience. |
+| [fbm API](https://fbmapi.ru) | Structured social media data for research, reports and custom applications. |
+| [fbm HUB](https://fbmhub.ru) | Client workspace for fbm API: service access, API keys, usage and documentation. |
+| [Портрет](https://fbmapi.social/) | Estimate the audience of a creator, channel or community from its link and public data. |
+| [OnLookBot](https://onlookbot.ru) | Publication screenshots, screencasts and social media metrics. **Project paused.** |
 
-We also build custom dashboards, data-collection systems, API integrations and
-on-premises analytics solutions for businesses, agencies and public-sector
-organizations.
+## MaxStat and MCP
 
-## MaxStat MCP: what an AI agent can get
+Find channels and posts, compare audience growth, views, reactions and publishing
+activity, and trace forwards.
 
-[MaxStat MCP](https://github.com/fbmdata/maxstat-mcp) gives Codex, Claude,
-Cursor and other MCP clients direct access to the live MaxStat index.
+[MaxStat MCP](https://github.com/fbmdata/maxstat-mcp) connects Codex, Claude Code,
+Cursor, Gemini CLI and other AI clients to MaxStat. Its **15 tools** return channel
+and post details, audience and engagement histories, forwards, the API plan,
+credit balance and usage history. You can also add a public or invite-only
+MAX channel to the data collection queue.
 
-| Verified on 2026-07-28 | Live index |
-| --- | ---: |
-| MAX channels | **367,759** |
-| Publications | **85,720,012** |
-| Channel categories | **42** |
+The repository contains plugins, skills and client settings. The MCP server runs
+on MaxStat. MaxStat is listed in the
+[Yandex AI Studio MCP Hub templates](https://aistudio.yandex.ru/ru/docs/ai-studio/concepts/mcp-hub/templates#maxstat).
 
-The index keeps growing; current totals are available through the MCP itself.
+[Get an API token](https://maxstat.ru/dashboard/api) ·
+[Setup and tools](https://github.com/fbmdata/maxstat-mcp#english) ·
+[Current index totals](https://github.com/fbmdata/maxstat-mcp#размер-индекса).
 
-### Channels
-
-- Search by name, description, URL, category, access type, audience size and
-  publication count.
-- Get the channel name, description, avatar, link, public/private access,
-  categories, subscriber count, post count and RKN status when available.
-- Retrieve daily subscriber history, absolute growth and growth percentage.
-- Analyze total, average and maximum views and reactions per post.
-- Measure publishing frequency and the distribution of text, photo, video,
-  file and other post formats.
-- Add a public or invite-only MAX channel to the MaxStat data collection queue.
-
-### Publications
-
-- Full-text search by channel, format, date, views and reactions.
-- Get the publication text, URL, type, attachments, views, detailed reaction
-  breakdown and timestamps.
-- Retrieve daily view and reaction histories for an individual publication.
-- Discover forwards and see which channels republished the original post.
-
-### API account
-
-- Check the current API plan, credit balance and request-level usage history.
-
-The server exposes **15 MCP tools**. See the
-[complete data contract and setup guide](https://github.com/fbmdata/maxstat-mcp)
-or [get an API token](https://maxstat.ru/dashboard/api). A Test Drive provides
-1,000 credits every 30 days and activates with the first API request.
-
-## Monitoring in the MaxStat dashboard
+### Monitoring and notifications
 
 Create a rule under [Monitoring](https://maxstat.ru/dashboard/monitoring).
 Add a recipient under [Notifications](https://maxstat.ru/dashboard/notifications)
-and select it in the rule. MaxStat sends matching events to your public HTTPS
-webhook, MAX, or Telegram. Monitoring requires an active paid plan.
-Rules and recipients cannot be managed through the API or MCP.
+and select it in the rule. MaxStat sends matching events to MAX, Telegram or a
+public HTTPS webhook. Monitoring requires an active paid plan.
+API and MCP cannot manage monitoring rules or recipients.
 
 ## Engineering
 
-Our team designs and operates:
+We build data collection systems, APIs, MCP integrations, dashboards and reports.
+We work with ClickHouse and PostgreSQL, connect BI and CRM systems, and deploy
+solutions in customer infrastructure.
 
-- high-volume public-data collection and processing;
-- developer APIs and Model Context Protocol integrations;
-- analytics dashboards and automated reporting;
-- ClickHouse, PostgreSQL, BI and CRM integrations;
-- on-premises deployments for corporate customers.
-
-We combine engineering, product thinking and hands-on knowledge of social
-platforms. The result is software that saves analysts and communications teams
-hours of routine work.
+We are improving Persona search, extending MaxStat channel analytics and
+expanding the fbm API client workspace.
 
 ## По-русски
 
-### Данные и аналитические продукты для России и СНГ
-
-**ООО «ФБМ Аналитикс»** — аккредитованная российская ИТ-компания. Мы создаём
-продукты для сбора и анализа публичных данных из социальных платформ,
-автоматизируем мониторинг и отчётность, выпускаем API и MCP-интеграции и
-разрабатываем корпоративные системы под ключ.
-
-Нашими решениями могут пользоваться коммуникационные и маркетинговые команды,
-агентства, аналитики, разработчики, крупные компании и государственные
-организации в России и странах СНГ. Мы превращаем разрозненные публичные данные
-в структурированные метрики, которые можно использовать в исследованиях,
-дашбордах, отчётах и AI-агентах.
+fbm (fly by metrics) создаёт продукты для работы с данными социальных медиа:
+аналитики MAX, поиска авторов, исследования аудитории, API и интеграций с
+AI-агентами. **ООО «ФБМ Аналитикс»** — аккредитованная российская ИТ-компания.
 
 ### Продукты
 
-| Продукт | Какие задачи решает |
+| Продукт | Что делает |
 | --- | --- |
-| [MaxStat](https://maxstat.ru) | Поиск и аналитика каналов и публикаций MAX через веб-интерфейс, API и MCP. Мониторинг настраивается в личном кабинете. |
-| [fbm API](https://fbmapi.ru) | Структурированные данные более чем о миллионе блогов на десяти платформах для поиска авторов, анализа рынка и планирования кампаний. |
-| [OnLook](https://onlookbot.ru) | Автоматические скриншоты публикаций, сбор метрик и подготовка отчётов по социальным платформам без ручной рутины. |
+| [MaxStat](https://maxstat.ru) | Поиск и аналитика каналов и публикаций MAX через сайт, API и MCP. Мониторинг настраивается в кабинете. |
+| [Persona](https://fbmpersona.ru/home) | Поиск авторов, каналов и сообществ по брифу и описанию целевой аудитории. |
+| [fbm API](https://fbmapi.ru) | Данные социальных медиа для исследований, отчётов и собственных приложений. |
+| [fbm HUB](https://fbmhub.ru) | Кабинет клиентов fbm API: доступные сервисы, API-ключи, расход и документация. |
+| [Портрет](https://fbmapi.social/) | Оценка аудитории автора, канала или сообщества по ссылке и публичным данным. |
+| [OnLookBot](https://onlookbot.ru) | Скриншоты, скринкасты и метрики публикаций. **Проект на паузе.** |
 
-### MaxStat MCP: какие данные получает AI-агент
+### MaxStat и MCP
 
-[MaxStat MCP](https://github.com/fbmdata/maxstat-mcp) подключает Codex, Claude,
-Cursor и другие MCP-клиенты к живому индексу MaxStat. AI-агент получает не
-«общую аналитику», а конкретные данные, которые можно проверить, сравнить и
-включить в исследование или отчёт.
+Ищите каналы и публикации, сравнивайте рост аудитории, просмотры, реакции и
+активность, находите пересылки.
 
-| Проверено 28 июля 2026 года | Живой индекс |
-| --- | ---: |
-| Каналы MAX | **367,759** |
-| Публикации | **85,720,012** |
-| Категории каналов | **42** |
+[MaxStat MCP](https://github.com/fbmdata/maxstat-mcp) подключает Codex, Claude Code,
+Cursor, Gemini CLI и другие AI-клиенты к MaxStat. **15 инструментов** возвращают
+карточки каналов и публикаций, историю аудитории, просмотров и реакций, пересылки,
+тариф API, остаток кредитов и историю списаний. Публичный или доступный по
+приглашению канал MAX можно добавить в очередь сбора данных.
 
-Индекс постоянно растёт. Актуальное количество каналов, публикаций и категорий
-можно запросить через сам MCP.
+В репозитории — плагины, навыки и настройки подключения.
+MCP-сервер работает на MaxStat.
+MaxStat включён в [шаблоны MCP Hub Yandex AI Studio](https://aistudio.yandex.ru/ru/docs/ai-studio/concepts/mcp-hub/templates#maxstat).
 
-#### Каналы
+[Получить API-токен](https://maxstat.ru/dashboard/api) ·
+[Подключение](https://github.com/fbmdata/maxstat-mcp#быстрый-старт) ·
+[Актуальные размеры индекса](https://github.com/fbmdata/maxstat-mcp#размер-индекса).
 
-- Поиск по названию, описанию, ссылке, категории, типу доступа, размеру
-  аудитории и количеству публикаций.
-- Карточка канала с названием, описанием, аватаром, ссылкой, категориями,
-  публичностью, числом подписчиков и публикаций и статусом РКН, если он
-  доступен.
-- Дневная история аудитории, абсолютный и процентный прирост подписчиков.
-- Суммарные, средние и максимальные просмотры и реакции на публикацию.
-- Частота публикаций и распределение контента по форматам: текст, фото, видео,
-  файлы и другие типы.
-- Добавление публичного или доступного по приглашению канала MAX в очередь
-  сбора данных MaxStat.
-
-#### Публикации
-
-- Полнотекстовый поиск по каналу, формату, периоду, просмотрам и реакциям.
-- Текст, ссылка, тип публикации, вложения, просмотры, подробная разбивка
-  реакций и временные метки.
-- Дневная история просмотров и реакций отдельной публикации.
-- Найденные пересылки и список каналов, которые разместили исходный материал.
-
-#### Учётная запись API
-
-- Проверка тарифа, остатка кредитов и истории списаний по отдельным запросам.
-
-Сервер предоставляет **15 инструментов MCP**. Полный контракт данных и инструкции
-по подключению находятся в
-[репозитории MaxStat MCP](https://github.com/fbmdata/maxstat-mcp). Получить
-токен можно в [личном кабинете MaxStat API](https://maxstat.ru/dashboard/api).
-Test Drive активируется первым API-запросом и предоставляет 1 000 кредитов
-каждые 30 дней.
-
-### Мониторинг в личном кабинете MaxStat
+#### Мониторинг и уведомления
 
 Создайте правило в разделе [«Мониторинг»](https://maxstat.ru/dashboard/monitoring).
 Добавьте получателя в разделе [«Уведомления»](https://maxstat.ru/dashboard/notifications)
-и выберите его в правиле. MaxStat отправляет подходящие под правило события
-на ваш публичный HTTPS-вебхук, в MAX или Telegram. Для мониторинга нужен
-действующий платный тариф. Управление правилами и получателями через API или MCP
-недоступно.
+и выберите его в правиле. MaxStat отправляет подходящие события в MAX, Telegram
+или на публичный HTTPS-вебхук. Для мониторинга нужен действующий платный тариф.
+Управление правилами и получателями через API или MCP недоступно.
 
-### Разработка и интеграции под задачи бизнеса
+### Разработка и интеграции
 
-Команда fbm проектирует и поддерживает:
+Создаём системы сбора данных, API, MCP-интеграции, дашборды и отчёты.
+Работаем с ClickHouse и PostgreSQL, подключаем BI и CRM, разворачиваем решения
+в инфраструктуре заказчика.
 
-- высоконагруженные системы сбора и обработки публичных данных;
-- корпоративные API и интеграции с MCP и AI-агентами;
-- аналитические дашборды и автоматизированную отчётность;
-- интеграции с ClickHouse, PostgreSQL, BI-системами и CRM;
-- on-premises-развёртывания в инфраструктуре заказчика.
+Развиваем поиск Persona, аналитику каналов MaxStat и кабинет клиентов fbm API.
 
-Мы соединяем инженерную разработку, продуктовый подход и практическое знание
-социальных платформ. Такие решения сокращают ручную работу, ускоряют
-исследования и помогают получать воспроизводимые данные для управленческих
-решений.
-
-## Contact
+## Contact / Контакты
 
 - Website: [fbmdata.ru](https://fbmdata.ru)
 - Email: [info@fbmdata.ru](mailto:info@fbmdata.ru)
@@ -191,5 +116,6 @@ Test Drive активируется первым API-запросом и пре�
 - Telegram: [@fbmdata](https://t.me/fbmdata)
 - MAX: [@fbm](https://max.ru/fbm)
 
-**Legal name:** ООО «ФБМ Аналитикс»  
+**Legal name / Юридическое название:** ООО «ФБМ Аналитикс»
+
 **ИНН:** 9704231353 · **ОГРН:** 1237700900216
